@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fusion conference dates and abstract deadlines</title>
+  <meta name="description" content="Dates and abstract submission deadlines of fusion and plasma data conferences.">
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="alternate" type="text/calendar" title="All conferences" href="calendar.ics">
+</head>
+<body data-today="{{ today }}">
+<header class="top">
+  <div class="wrap">
+    <h1>Fusion conference dates</h1>
+    <p class="lede">Meeting dates and abstract deadlines for {{ series|length }} conference series, collected automatically from conference websites and Indico.</p>
+    <p class="meta">Data checked {{ last_run[:10] if last_run else "—" }} · page built {{ built }} ·
+      <a href="calendar.ics">Subscribe (iCal)</a> · <a href="data.json">data.json</a></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="all-h">
+    <div class="section-head">
+      <h2 id="all-h">All editions</h2>
+      <div class="controls">
+        <label class="toggle"><input type="checkbox" id="show-past"> Show past editions</label>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Filter by conference">
+      <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
+      {% for s in series %}
+      <button type="button" class="chip" data-filter="{{ s.key }}" aria-pressed="false" title="{{ s.name }}">{{ s.acronym }}</button>
+      {% endfor %}
+    </div>
+    <div class="table-wrap">
+    <table id="editions">
+      <thead>
+        <tr><th>Conference</th><th>Edition</th><th>Dates</th><th>Location</th><th>Abstract deadline</th><th>Data</th></tr>
+      </thead>
+      <tbody>
+      {% for r in rows %}
+        <tr data-series="{{ r.series.key }}" data-end="{{ r.end_iso }}" data-deadline="{{ r.deadline_iso }}" class="conf-{{ r.confidence }}">
+          <td><span class="tag">{{ r.series.acronym }}</span></td>
+          <td>{% if r.ed.url %}<a href="{{ r.ed.url }}">{{ r.ed.title or (r.series.name ~ " " ~ r.ed.year) }}</a>{% else %}{{ r.ed.title or (r.series.name ~ " " ~ r.ed.year) }}{% endif %}{% if r.ed.note %}<div class="note">{{ r.ed.note }}</div>{% endif %}</td>
+          <td class="nowrap">{{ r.dates }}</td>
+          <td>{{ r.ed.location or "—" }}</td>
+          <td class="nowrap deadline-cell">{{ r.deadline }}</td>
+          <td><span class="badge badge-{{ r.confidence }}" title="{% if r.confidence == 'confirmed' %}From structured data or entered by hand{% elif r.confidence == 'parsed' %}Read from page text{% else %}Estimated from previous editions{% endif %}{% if r.checked %} · checked {{ r.checked }}{% endif %}">{{ r.confidence }}</span></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="legend">
+      <span class="badge badge-confirmed">confirmed</span> Indico, calendar data or entered by hand ·
+      <span class="badge badge-parsed">parsed</span> read from page text ·
+      <span class="badge badge-estimated">estimated</span> projected from previous editions
+    </p>
+  </section>
+
+  <section aria-labelledby="series-h">
+    <h2 id="series-h">Conference series</h2>
+    <ul class="series-list">
+      {% for s in series %}
+      <li><span class="tag">{{ s.acronym }}</span>
+        {% if s.url %}<a href="{{ s.url }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}
+        <span class="muted">· {{ s.cadence }} · <a href="calendar-{{ s.key }}.ics">iCal</a></span></li>
+      {% endfor %}
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Always confirm dates on the official conference website. To add a conference or correct a date, edit <code>conferences.yaml</code> or <code>data/overrides.yaml</code> in the repository.</p>
+</footer>
+<script src="static/app.js"></script>
+</body>
+</html>

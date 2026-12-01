@@ -1,0 +1,152 @@
+# Registry of conference series.
+#
+# Each series has one or more `sources`. Each source is optional; the sources
+# complement each other. See README.md for all options.
+#
+#   type: indico  -> Indico export API (best: structured data)
+#   type: html    -> generic web pages (URL templates, hub pages, known URLs)
+#
+# Manual data and seed URLs go in data/overrides.yaml.
+
+# Shared lists (YAML anchors). Indico servers where fusion meetings are often hosted.
+x-indico-servers: &indico_servers
+  - https://indico.global
+  - https://conferences.iaea.org
+  - https://indico.euro-fusion.org
+  - https://indico.cern.ch
+
+series:
+  - key: sofe
+    name: IEEE Symposium on Fusion Engineering
+    acronym: SOFE
+    url: https://ieee-npss.org/
+    cadence: biennial-odd
+    match:
+      - Symposium on Fusion Engineering
+    sources:
+      - type: indico
+        servers: *indico_servers
+        search: ["Fusion Engineering", "SOFE"]
+      - type: indico
+        server: https://indico.global
+        event_ids: [18408] # 2027 PPC-SOFE, San Diego
+      - type: html
+        templates:
+          - https://www.psfc.mit.edu/sofe{year}/
+          - https://sofe{year}.org/
+          - https://www.sofe{year}.org/
+
+  - key: soft
+    name: Symposium on Fusion Technology
+    acronym: SOFT
+    cadence: biennial-even
+    match:
+      - Symposium on Fusion Technology
+    exclude:
+      - Fusion Technology for ITER # unrelated CERN talk series
+    sources:
+      - type: html
+        templates:
+          - https://soft{year}.org/
+          - https://www.soft{year}.org/
+          - https://www.soft{year}.eu/
+          - https://soft{year}.eu/
+          - https://www.soft{year}.com/
+          - https://event.fourwaves.com/soft{year}
+      - type: indico
+        servers: *indico_servers
+        search: ["Symposium on Fusion Technology"]
+
+  - key: iaea-fec
+    name: IAEA Fusion Energy Conference
+    acronym: FEC
+    url: https://www.iaea.org/events
+    cadence: biennial
+    match:
+      - Fusion Energy Conference
+    exclude:
+      - luncheon
+      - Women in Fusion
+    sources:
+      - type: indico
+        servers: [https://conferences.iaea.org]
+        search: ["Fusion Energy Conference"]
+        categories: [1]
+
+  - key: iaea-ai-fusion
+    name: IAEA Technical Meeting on AI for Fusion
+    acronym: AI for Fusion
+    url: https://conferences.iaea.org/
+    cadence: irregular
+    match:
+      - AI for (Accelerating )?Fusion
+      - Artificial Intelligence (for|in) (Accelerating )?Fusion
+    exclude:
+      - Nuclear Security
+      - Nuclear Technology and Applications
+      - Fuel Manufacturing
+    sources:
+      - type: indico
+        servers: [https://conferences.iaea.org]
+        search: ["AI for Fusion", "Artificial Intelligence Fusion", "AI Accelerating Fusion"]
+        categories: [1]
+
+  - key: iaea-fdpva
+    name: IAEA Technical Meeting on Fusion Data Processing, Validation and Analysis
+    acronym: FDPVA
+    url: https://conferences.iaea.org/
+    cadence: biennial-odd
+    match:
+      - Fusion Data Processing,? Validation and Analysis
+    sources:
+      - type: indico
+        servers: [https://conferences.iaea.org]
+        search: ["Fusion Data Processing"]
+        categories: [1]
+
+  - key: icddps
+    name: International Conference on Data-Driven Plasma Science
+    acronym: ICDDPS
+    url: https://www.icddps.org/
+    cadence: annual
+    match:
+      - Data[- ]Driven Plasma Science
+    sources:
+      - type: html
+        # The series home page shows the current edition and lists all past editions.
+        urls: [https://www.icddps.org/]
+        hubs:
+          - https://www.icddps.org/
+          - https://www.icddps.org/previous-conferences
+        templates:
+          - https://{n}.icddps.org/
+        numbers: [7, 12]
+      - type: indico
+        servers: *indico_servers
+        search: ["Data-Driven Plasma Science", "ICDDPS"]
+
+  - key: aapps-dpp
+    name: AAPPS-DPP Asia-Pacific Conference on Plasma Physics
+    acronym: AAPPS-DPP
+    url: https://www.aappsdpp.org/
+    cadence: annual
+    match:
+      - Asia-Pacific Conference on Plasma Physics
+      - AAPPS-?DPP
+      - DPP20\d\d
+    sources:
+      - type: html
+        templates:
+          - https://www.aappsdpp.org/DPP{year}/
+        years_back: 5
+
+  - key: volda
+    name: Visualizing Offline and Live Data with AI Workshop
+    acronym: VOLDA
+    cadence: annual
+    match:
+      - Visuali[sz]ing Offline and Live Data
+    sources:
+      - type: indico
+        servers: *indico_servers
+        search: ["VOLDA", "Visualizing Offline and Live Data"]

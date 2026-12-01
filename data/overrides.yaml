@@ -1,0 +1,55 @@
+# Manual data. Values here always win over automatic data.
+#
+# Two kinds of entry:
+#   1. A seed URL only. The page is read automatically:
+#        - {series: icddps, year: 2028, url: https://example.org/icddps-9/}
+#   2. Full or partial values (for example when no website has the data):
+#        - series: volda
+#          year: 2026
+#          start: 2026-06-10
+#          end: 2026-06-12
+#          location: Somewhere
+#          abstract_deadline: 2026-03-01
+#          url: https://...
+#          ref: where the value comes from
+#
+# `series` must be a key from conferences.yaml.
+
+editions:
+  - series: volda
+    year: 2024
+    title: VOLDA Workshop, first edition
+    start: 2024-06-11
+    end: 2024-06-13
+    location: Princeton University, Princeton, NJ, USA
+    ref: https://www.frontiersin.org/research-topics/68014
+
+  - series: volda
+    year: 2025
+    title: VOLDA Workshop, second edition
+    start: 2025-11-18
+    end: 2025-11-20
+    location: CIEMAT Research Center, Madrid, Spain
+    ref: https://www.frontiersin.org/research-topics/70139
+
+  - series: icddps
+    year: 2025
+    number: 6
+    title: 6th International Conference on Data-Driven Plasma Science (ICDDPS-6)
+    start: 2025-08-04
+    end: 2025-08-08
+    location: Santa Fe, NM, USA
+    ref: https://pubs.aip.org/pop/collection/752533/Papers-from-the-6th-International-Conference-on
+
+  - series: icddps
+    year: 2024
+    location: University of California, Berkeley, CA, USA
+    url: https://na.eventscloud.com/website/63026/
+
+  - series: soft
+    year: 2024
+    location: Dublin City University, Dublin, Ireland
+
+  - series: sofe
+    year: 2025
+    location: MIT, Cambridge, MA, USA

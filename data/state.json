@@ -1,0 +1,203 @@
+{
+  "strategies": {
+    "sofe indico:https://indico.global:search:Fusion Engineering": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "sofe indico:https://indico.global:search:SOFE": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "sofe indico:https://conferences.iaea.org:search:Fusion Engineering": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "sofe indico:https://conferences.iaea.org:search:SOFE": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "sofe indico:https://indico.euro-fusion.org:search:Fusion Engineering": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "sofe indico:https://indico.euro-fusion.org:search:SOFE": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "sofe indico:https://indico.cern.ch:search:Fusion Engineering": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "sofe indico:https://indico.cern.ch:search:SOFE": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "sofe html:template:https://www.psfc.mit.edu/sofe{year}/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "sofe html:template:https://sofe{year}.org/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "sofe html:template:https://www.sofe{year}.org/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "soft html:template:https://soft{year}.org/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "soft html:template:https://www.soft{year}.org/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "soft html:template:https://www.soft{year}.eu/": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "soft html:template:https://soft{year}.eu/": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "soft html:template:https://www.soft{year}.com/": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "soft html:template:https://event.fourwaves.com/soft{year}": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "soft indico:https://indico.global:search:Symposium on Fusion Technology": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "soft indico:https://conferences.iaea.org:search:Symposium on Fusion Technology": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "soft indico:https://indico.euro-fusion.org:search:Symposium on Fusion Technology": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "soft indico:https://indico.cern.ch:search:Symposium on Fusion Technology": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "iaea-fec indico:https://conferences.iaea.org:search:Fusion Energy Conference": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "iaea-fec indico:https://conferences.iaea.org:category:1": {
+      "misses": 1,
+      "last_hit": "2026-12-01"
+    },
+    "iaea-ai-fusion indico:https://conferences.iaea.org:search:AI for Fusion": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "iaea-ai-fusion indico:https://conferences.iaea.org:search:Artificial Intelligence Fusion": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "iaea-ai-fusion indico:https://conferences.iaea.org:search:AI Accelerating Fusion": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "iaea-ai-fusion indico:https://conferences.iaea.org:category:1": {
+      "misses": 1,
+      "last_hit": "2026-12-01"
+    },
+    "iaea-fdpva indico:https://conferences.iaea.org:search:Fusion Data Processing": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "iaea-fdpva indico:https://conferences.iaea.org:category:1": {
+      "misses": 1,
+      "last_hit": "2026-12-01"
+    },
+    "icddps html:hub:https://www.icddps.org/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "icddps html:hub:https://www.icddps.org/previous-conferences": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "icddps html:template:https://{n}.icddps.org/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "icddps indico:https://indico.global:search:Data-Driven Plasma Science": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "icddps indico:https://indico.global:search:ICDDPS": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "icddps indico:https://conferences.iaea.org:search:Data-Driven Plasma Science": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "icddps indico:https://conferences.iaea.org:search:ICDDPS": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "icddps indico:https://indico.euro-fusion.org:search:Data-Driven Plasma Science": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "icddps indico:https://indico.euro-fusion.org:search:ICDDPS": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "icddps indico:https://indico.cern.ch:search:Data-Driven Plasma Science": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "icddps indico:https://indico.cern.ch:search:ICDDPS": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "aapps-dpp html:template:https://www.aappsdpp.org/DPP{year}/": {
+      "misses": 0,
+      "last_hit": "2026-12-01"
+    },
+    "volda indico:https://indico.global:search:VOLDA": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "volda indico:https://indico.global:search:Visualizing Offline and Live Data": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "volda indico:https://conferences.iaea.org:search:VOLDA": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "volda indico:https://conferences.iaea.org:search:Visualizing Offline and Live Data": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "volda indico:https://indico.euro-fusion.org:search:VOLDA": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "volda indico:https://indico.euro-fusion.org:search:Visualizing Offline and Live Data": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "volda indico:https://indico.cern.ch:search:VOLDA": {
+      "misses": 4,
+      "last_hit": null
+    },
+    "volda indico:https://indico.cern.ch:search:Visualizing Offline and Live Data": {
+      "misses": 4,
+      "last_hit": null
+    }
+  },
+  "last_run": "2026-12-01T14:01:17+00:00",
+  "warnings": [],
+  "changes": []
+}

@@ -1,0 +1,709 @@
+{
+  "editions": [
+    {
+      "series_key": "aapps-dpp",
+      "year": 2021,
+      "start": "2021-09-26",
+      "end": "2021-10-01",
+      "url": "https://www.aappsdpp.org/DPP2021/",
+      "field_sources": {
+        "start": "text",
+        "end": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.aappsdpp.org/DPP2021/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "aapps-dpp",
+      "year": 2022,
+      "title": "AAPPS-DPP",
+      "start": "2022-10-09",
+      "end": "2022-10-14",
+      "abstract_deadline": "2022-06-30",
+      "url": "https://www.aappsdpp.org/DPP2022/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.aappsdpp.org/DPP2022/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "aapps-dpp",
+      "year": 2023,
+      "title": "AAPPS-DPP",
+      "start": "2023-11-12",
+      "end": "2023-11-17",
+      "abstract_deadline": "2023-05-31",
+      "url": "https://www.aappsdpp.org/DPP2023/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.aappsdpp.org/DPP2023/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "aapps-dpp",
+      "year": 2024,
+      "title": "DPP2024",
+      "start": "2024-11-03",
+      "end": "2024-11-08",
+      "abstract_deadline": "2024-06-21",
+      "url": "https://www.aappsdpp.org/DPP2024/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.aappsdpp.org/DPP2024/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "aapps-dpp",
+      "year": 2025,
+      "title": "DPP2025",
+      "start": "2025-09-21",
+      "end": "2025-09-26",
+      "abstract_deadline": "2025-04-30",
+      "url": "https://www.aappsdpp.org/DPP2025/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.aappsdpp.org/DPP2025/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "aapps-dpp",
+      "year": 2026,
+      "title": "DPP2026",
+      "start": "2026-10-11",
+      "end": "2026-10-16",
+      "abstract_deadline": "2026-05-31",
+      "url": "https://www.aappsdpp.org/DPP2026/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.aappsdpp.org/DPP2026/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-ai-fusion",
+      "year": 2023,
+      "title": "Workshop on AI for Accelerating Fusion and Plasma Science",
+      "start": "2023-11-28",
+      "end": "2023-12-01",
+      "location": "IAEA Headquarters",
+      "abstract_deadline": "2023-06-30",
+      "url": "https://conferences.iaea.org/event/335/",
+      "field_sources": {
+        "title": "indico",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "abstract_deadline": "text",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/335/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-ai-fusion",
+      "year": 2026,
+      "number": 2,
+      "title": "Second Workshop on AI for Accelerating Fusion Energy and Plasma Science (AI for Fusion)",
+      "start": "2026-11-09",
+      "end": "2026-11-11",
+      "location": "College Station, TX, USA",
+      "url": "https://conferences.iaea.org/event/454/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/454/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fdpva",
+      "year": 2021,
+      "number": 4,
+      "title": "4th IAEA Technical Meeting on Fusion Data Processing, Validation and Analysis",
+      "start": "2021-11-29",
+      "end": "2021-12-06",
+      "location": "Virtual event",
+      "url": "https://conferences.iaea.org/event/251/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/251/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fdpva",
+      "year": 2023,
+      "number": 5,
+      "title": "Fifth Technical Meeting on Fusion Data Processing, Validation and Analysis",
+      "start": "2023-06-12",
+      "end": "2023-06-15",
+      "location": "Ghent University, Ghent, Belgium",
+      "abstract_deadline": "2023-04-19",
+      "url": "https://conferences.iaea.org/event/346/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "abstract_deadline": "text",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/346/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fdpva",
+      "year": 2025,
+      "number": 6,
+      "title": "Sixth IAEA Technical Meeting on Fusion Data Processing, Validation and Analysis",
+      "start": "2025-09-09",
+      "end": "2025-09-12",
+      "location": "Fudan University, Shanghai, China",
+      "abstract_deadline": "2025-05-30",
+      "url": "https://conferences.iaea.org/event/393/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "abstract_deadline": "text",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/393/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fdpva",
+      "year": 2027,
+      "number": 7,
+      "title": "Seventh IAEA Technical Meeting on Fusion Data Processing, Validation and Analysis",
+      "start": "2027-09-21",
+      "end": "2027-09-24",
+      "location": "Frascati, Italy (TBC)",
+      "abstract_deadline": "2027-05-30",
+      "url": "https://conferences.iaea.org/event/501/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "abstract_deadline": "text",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/501/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2012,
+      "number": 24,
+      "title": "24th IAEA Fusion Energy Conference - IAEA CN-197",
+      "start": "2012-10-07",
+      "end": "2012-10-13",
+      "abstract_deadline": "2012-04-01",
+      "url": "https://conferences.iaea.org/event/10/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "abstract_deadline": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/10/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2014,
+      "number": 25,
+      "title": "25th IAEA Fusion Energy Conference - IAEA CN-221",
+      "start": "2014-10-12",
+      "end": "2014-10-18",
+      "location": "Hotel Park Inn Pribaltiyskaya",
+      "url": "https://conferences.iaea.org/event/46/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/46/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2016,
+      "number": 26,
+      "title": "26th IAEA Fusion Energy Conference - IAEA CN-234",
+      "start": "2016-10-17",
+      "end": "2016-10-22",
+      "location": "Kyoto International Conference Center",
+      "url": "https://conferences.iaea.org/event/98/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/98/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2018,
+      "number": 27,
+      "title": "27th IAEA Fusion Energy Conference - IAEA CN-258",
+      "start": "2018-10-22",
+      "end": "2018-10-27",
+      "location": "Mahatma Mandir Conference Centre",
+      "url": "https://conferences.iaea.org/event/151/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/151/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2021,
+      "number": 28,
+      "title": "28th IAEA Fusion Energy Conference (FEC 2020)",
+      "start": "2021-05-10",
+      "end": "2021-05-15",
+      "location": "Virtual Event",
+      "url": "https://conferences.iaea.org/event/214/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/214/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2023,
+      "number": 29,
+      "title": "29th Fusion Energy Conference (FEC 2023)‎",
+      "start": "2023-10-16",
+      "end": "2023-10-21",
+      "location": "London, UK",
+      "url": "https://conferences.iaea.org/event/316/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/316/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2025,
+      "number": 30,
+      "title": "30th IAEA Fusion Energy Conference (IAEA FEC 2025)‎",
+      "start": "2025-10-13",
+      "end": "2025-10-18",
+      "location": "Tianfu International Convention Center",
+      "url": "https://conferences.iaea.org/event/392/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/392/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "iaea-fec",
+      "year": 2027,
+      "number": 31,
+      "title": "31st IAEA Fusion Energy Conference (IAEA FEC 2027)‎",
+      "start": "2027-10-04",
+      "end": "2027-10-09",
+      "abstract_deadline": "2027-03-14",
+      "url": "https://conferences.iaea.org/event/486/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "abstract_deadline": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://conferences.iaea.org/event/486/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "icddps",
+      "year": 2018,
+      "title": "International Conference on Data-Driven Plasma Science - York Plasma Institute, University of York",
+      "start": "2018-07-11",
+      "end": "2018-07-13",
+      "url": "https://www.york.ac.uk/physics-engineering-technology/ypi/conferencesevents/icddps/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.york.ac.uk/physics-engineering-technology/ypi/conferencesevents/icddps/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "icddps",
+      "year": 2019,
+      "number": 2,
+      "title": "2nd International Conference on Data Driven Plasma Science - Sciencesconf.org",
+      "start": "2019-05-13",
+      "end": "2019-05-17",
+      "url": "https://icddps2019.sciencesconf.org",
+      "field_sources": {
+        "title": "text",
+        "number": "text",
+        "start": "text",
+        "end": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://icddps2019.sciencesconf.org"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "icddps",
+      "year": 2020,
+      "number": 3,
+      "title": "ICDDPS-3",
+      "start": "2020-04-20",
+      "end": "2020-04-24",
+      "url": "https://web.archive.org/web/20191201105011/http://www.ppl.eng.osaka-u.ac.jp/ICDDPS3/",
+      "field_sources": {
+        "title": "text",
+        "number": "text",
+        "start": "text",
+        "end": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://web.archive.org/web/20191201105011/http://www.ppl.eng.osaka-u.ac.jp/ICDDPS3/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "icddps",
+      "year": 2023,
+      "number": 4,
+      "title": "ICDDPS-4",
+      "start": "2023-04-16",
+      "end": "2023-04-21",
+      "abstract_deadline": "2022-12-16",
+      "url": "https://web.archive.org/web/20221206111658/https://www-ppl.eng.osaka-u.ac.jp/ICDDPS4/",
+      "field_sources": {
+        "title": "text",
+        "number": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://web.archive.org/web/20221206111658/https://www-ppl.eng.osaka-u.ac.jp/ICDDPS4/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "icddps",
+      "year": 2024,
+      "start": "2024-08-12",
+      "end": "2024-08-16",
+      "url": "https://na.eventscloud.com/website/63026/",
+      "field_sources": {
+        "start": "text",
+        "end": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://na.eventscloud.com/website/63026/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "icddps",
+      "year": 2026,
+      "number": 7,
+      "title": "ICDDPS-7 / Kiel",
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "abstract_deadline": "2026-06-15",
+      "url": "https://7.icddps.org/",
+      "field_sources": {
+        "title": "text",
+        "number": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://7.icddps.org/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "icddps",
+      "year": 2027,
+      "number": 8,
+      "title": "ICDDPS-8 · Data-Driven Plasma Science · Daejeon 2027",
+      "start": "2027-04-05",
+      "end": "2027-04-09",
+      "abstract_deadline": "2026-12-06",
+      "url": "https://8.icddps.org/",
+      "field_sources": {
+        "title": "text",
+        "number": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://8.icddps.org/",
+        "https://www.icddps.org/",
+        "https://www.icddps.org/contact/",
+        "https://www.icddps.org/previous-conferences/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "sofe",
+      "year": 2017,
+      "number": 27,
+      "title": "27th IEEE Symposium on Fusion Engineering",
+      "start": "2017-06-04",
+      "end": "2017-06-08",
+      "location": "Marriott Shanghai City Center",
+      "abstract_deadline": "2017-02-24",
+      "url": "https://indico.global/event/6858/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "abstract_deadline": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://indico.global/event/6858/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "sofe",
+      "year": 2019,
+      "number": 28,
+      "title": "28th IEEE Symposium on Fusion Engineering",
+      "start": "2019-06-02",
+      "end": "2019-06-08",
+      "location": "Sawgrass Marriott Resort",
+      "url": "https://indico.global/event/6859/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://indico.global/event/6859/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "sofe",
+      "year": 2025,
+      "title": "2025 IEEE Symposium on Fusion Engineering (SOFE2025)",
+      "start": "2025-06-23",
+      "end": "2025-06-26",
+      "url": "https://www.psfc.mit.edu/sofe2025/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.psfc.mit.edu/sofe2025/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "sofe",
+      "year": 2027,
+      "number": 13,
+      "title": "2027 IEEE Pulsed Power Conference (PPC) and Symposium on Fusion Engineering (SOFE)",
+      "start": "2027-06-19",
+      "end": "2027-06-24",
+      "location": "San Diego, California, USA",
+      "abstract_deadline": "2027-02-01",
+      "url": "https://indico.global/event/18408/",
+      "field_sources": {
+        "title": "indico",
+        "number": "text",
+        "start": "indico",
+        "end": "indico",
+        "location": "indico",
+        "abstract_deadline": "text",
+        "url": "indico"
+      },
+      "source_urls": [
+        "https://indico.global/event/18408/",
+        "https://sofe2027.org/",
+        "https://www.sofe2027.org/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "soft",
+      "year": 2024,
+      "number": 33,
+      "title": "33rd Symposium on Fusion Technology",
+      "start": "2024-09-22",
+      "end": "2024-09-27",
+      "url": "https://event.fourwaves.com/soft2024",
+      "field_sources": {
+        "title": "text",
+        "number": "text",
+        "start": "jsonld",
+        "end": "jsonld",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://event.fourwaves.com/soft2024"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    },
+    {
+      "series_key": "soft",
+      "year": 2026,
+      "number": 34,
+      "title": "SOFT 2026 - 34th Symposium on Fusion Technology",
+      "start": "2026-09-21",
+      "end": "2026-09-25",
+      "abstract_deadline": "2026-03-10",
+      "url": "https://soft2026.org/",
+      "field_sources": {
+        "title": "text",
+        "number": "text",
+        "start": "text",
+        "end": "text",
+        "abstract_deadline": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://soft2026.org/"
+      ],
+      "fetched_at": "2026-12-01T14:01:17.057760Z"
+    }
+  ]
+}
