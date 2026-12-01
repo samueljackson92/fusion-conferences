@@ -63,6 +63,24 @@ def _rows(editions: list[Edition], series_by_key: dict[str, Series]) -> list[dic
     return rows
 
 
+def series_links(series_list: list[Series], editions: list[Edition], today: date) -> dict[str, str]:
+    """Link each series to its next edition, else its latest edition, else `series.url`.
+
+    Edition URLs come from the fetched data, so they stay current. A home page of a
+    series often moves or does not exist (aappsdpp.org has only /DPP{year}/ pages).
+    """
+    links: dict[str, str] = {}
+    for s in series_list:
+        own = [e for e in editions if e.series_key == s.key and e.url and e.start]
+        future = sorted((e for e in own if not e.is_past(today)), key=lambda e: e.start or today)
+        past = sorted((e for e in own if e.is_past(today)), key=lambda e: e.start or today)
+        best = future[0] if future else (past[-1] if past else None)
+        url = best.url if best else s.url
+        if url:
+            links[s.key] = url
+    return links
+
+
 def build_site(
     series_list: list[Series],
     editions: list[Edition],
@@ -82,6 +100,7 @@ def build_site(
     rows = _rows(editions, series_by_key)
     html = env.get_template("index.html.j2").render(
         series=series_list,
+        links=series_links(series_list, editions, today),
         rows=rows,
         today=today.isoformat(),
         built=datetime.now().astimezone().strftime("%d %b %Y %H:%M %Z"),

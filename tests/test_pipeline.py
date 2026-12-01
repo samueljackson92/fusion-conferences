@@ -116,3 +116,15 @@ def test_future_years_simulation():
 def test_dead_strategies_are_reported():
     state = RunState(strategies={"soft html:template:https://www.soft{year}.eu/": {"misses": 3}})
     assert "soft{year}.eu" in report([], [], state, date(2026, 12, 1))
+
+
+def test_series_links_prefer_next_then_latest_edition():
+    from confagg.build import series_links
+
+    eds = [
+        ed(2024, start=date(2024, 9, 22), url="https://old.example/"),
+        ed(2026, start=date(2026, 9, 21), url="https://new.example/"),
+    ]
+    assert series_links([SOFT], eds, date(2026, 1, 1)) == {"soft": "https://new.example/"}
+    assert series_links([SOFT], eds[:1], date(2026, 1, 1)) == {"soft": "https://old.example/"}
+    assert series_links([SOFT], [], date(2026, 1, 1)) == {}

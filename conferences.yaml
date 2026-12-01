@@ -19,7 +19,6 @@ series:
   - key: sofe
     name: IEEE Symposium on Fusion Engineering
     acronym: SOFE
-    url: https://ieee-npss.org/
     cadence: biennial-odd
     match:
       - Symposium on Fusion Engineering
@@ -60,7 +59,6 @@ series:
   - key: iaea-fec
     name: IAEA Fusion Energy Conference
     acronym: FEC
-    url: https://www.iaea.org/events
     cadence: biennial
     match:
       - Fusion Energy Conference
@@ -76,7 +74,6 @@ series:
   - key: iaea-ai-fusion
     name: IAEA Technical Meeting on AI for Fusion
     acronym: AI for Fusion
-    url: https://conferences.iaea.org/
     cadence: irregular
     match:
       - AI for (Accelerating )?Fusion
@@ -94,7 +91,6 @@ series:
   - key: iaea-fdpva
     name: IAEA Technical Meeting on Fusion Data Processing, Validation and Analysis
     acronym: FDPVA
-    url: https://conferences.iaea.org/
     cadence: biennial-odd
     match:
       - Fusion Data Processing,? Validation and Analysis
@@ -128,7 +124,6 @@ series:
   - key: aapps-dpp
     name: AAPPS-DPP Asia-Pacific Conference on Plasma Physics
     acronym: AAPPS-DPP
-    url: https://www.aappsdpp.org/
     cadence: annual
     match:
       - Asia-Pacific Conference on Plasma Physics

@@ -63,7 +63,7 @@
     <ul class="series-list">
       {% for s in series %}
       <li><span class="tag">{{ s.acronym }}</span>
-        {% if s.url %}<a href="{{ s.url }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}
+        {% if s.key in links %}<a href="{{ links[s.key] }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}
         <span class="muted">· {{ s.cadence }} · <a href="calendar-{{ s.key }}.ics">iCal</a></span></li>
       {% endfor %}
     </ul>
