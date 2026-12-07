@@ -14,7 +14,7 @@
       "source_urls": [
         "https://www.aappsdpp.org/DPP2021/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "aapps-dpp",
@@ -34,7 +34,7 @@
       "source_urls": [
         "https://www.aappsdpp.org/DPP2022/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "aapps-dpp",
@@ -54,7 +54,7 @@
       "source_urls": [
         "https://www.aappsdpp.org/DPP2023/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "aapps-dpp",
@@ -74,7 +74,7 @@
       "source_urls": [
         "https://www.aappsdpp.org/DPP2024/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "aapps-dpp",
@@ -94,7 +94,7 @@
       "source_urls": [
         "https://www.aappsdpp.org/DPP2025/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "aapps-dpp",
@@ -114,7 +114,25 @@
       "source_urls": [
         "https://www.aappsdpp.org/DPP2026/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
+    },
+    {
+      "series_key": "aapps-dpp",
+      "year": 2027,
+      "title": "AAPPS-DPP2027",
+      "start": "2027-09-19",
+      "end": "2027-09-24",
+      "url": "https://www.aappsdpp.org/DPP2027/",
+      "field_sources": {
+        "title": "text",
+        "start": "text",
+        "end": "text",
+        "url": "text"
+      },
+      "source_urls": [
+        "https://www.aappsdpp.org/DPP2027/"
+      ],
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-ai-fusion",
@@ -136,7 +154,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/335/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-ai-fusion",
@@ -158,7 +176,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/454/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fdpva",
@@ -180,7 +198,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/251/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fdpva",
@@ -204,7 +222,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/346/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fdpva",
@@ -228,7 +246,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/393/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fdpva",
@@ -252,7 +270,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/501/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -274,7 +292,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/10/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -296,7 +314,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/46/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -318,7 +336,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/98/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -340,7 +358,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/151/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -362,7 +380,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/214/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -384,7 +402,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/316/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -406,7 +424,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/392/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "iaea-fec",
@@ -428,7 +446,7 @@
       "source_urls": [
         "https://conferences.iaea.org/event/486/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "icddps",
@@ -446,7 +464,7 @@
       "source_urls": [
         "https://www.york.ac.uk/physics-engineering-technology/ypi/conferencesevents/icddps/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "icddps",
@@ -466,7 +484,7 @@
       "source_urls": [
         "https://icddps2019.sciencesconf.org"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "icddps",
@@ -486,7 +504,7 @@
       "source_urls": [
         "https://web.archive.org/web/20191201105011/http://www.ppl.eng.osaka-u.ac.jp/ICDDPS3/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "icddps",
@@ -508,7 +526,7 @@
       "source_urls": [
         "https://web.archive.org/web/20221206111658/https://www-ppl.eng.osaka-u.ac.jp/ICDDPS4/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "icddps",
@@ -524,7 +542,7 @@
       "source_urls": [
         "https://na.eventscloud.com/website/63026/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "icddps",
@@ -546,7 +564,7 @@
       "source_urls": [
         "https://7.icddps.org/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "icddps",
@@ -555,7 +573,7 @@
       "title": "ICDDPS-8 · Data-Driven Plasma Science · Daejeon 2027",
       "start": "2027-04-05",
       "end": "2027-04-09",
-      "abstract_deadline": "2026-12-06",
+      "abstract_deadline": "2026-12-20",
       "url": "https://8.icddps.org/",
       "field_sources": {
         "title": "text",
@@ -569,9 +587,10 @@
         "https://8.icddps.org/",
         "https://www.icddps.org/",
         "https://www.icddps.org/contact/",
+        "https://abstracts.icddps.org",
         "https://www.icddps.org/previous-conferences/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "sofe",
@@ -595,7 +614,7 @@
       "source_urls": [
         "https://indico.global/event/6858/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "sofe",
@@ -617,7 +636,7 @@
       "source_urls": [
         "https://indico.global/event/6859/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "sofe",
@@ -635,7 +654,7 @@
       "source_urls": [
         "https://www.psfc.mit.edu/sofe2025/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "sofe",
@@ -661,7 +680,7 @@
         "https://sofe2027.org/",
         "https://www.sofe2027.org/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "soft",
@@ -681,7 +700,7 @@
       "source_urls": [
         "https://event.fourwaves.com/soft2024"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     },
     {
       "series_key": "soft",
@@ -703,7 +722,7 @@
       "source_urls": [
         "https://soft2026.org/"
       ],
-      "fetched_at": "2026-12-01T14:22:13.014561Z"
+      "fetched_at": "2026-12-07T16:58:00.065713Z"
     }
   ]
 }
